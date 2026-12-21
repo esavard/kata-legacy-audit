@@ -26,8 +26,8 @@
          whatever was installed circa the Azure migration and has never been bumped -
          flagged by dependency scanners (GHSA-5crp-9r3c-p9vr and friends: insecure
          defaults / high resource usage on crafted input in Newtonsoft.Json < 13.0.1). -->
-    <PackageReference Include="Newtonsoft.Json" Version="12.0.1" />
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="8.0.8" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="8.0.34" />
 
     <!-- JWT bearer auth, added during the Azure port so the Angular SPA could call the
          API with a token instead of cookies. -->
@@ -37,7 +37,7 @@
          Pinned to 2.0.8, which predates the fix for CVE-2018-1285 (log4net's XML config
          loader is vulnerable to a maliciously crafted config enabling untrusted external
          entity resolution). The fixed version is 2.0.10+; this one's never been bumped. -->
-    <PackageReference Include="log4net" Version="2.0.8" />
+    <PackageReference Include="log4net" Version="3.6.0" />
 
     <!-- PDF generation for estimates/invoices - iTextSharp, the pre-iText7 AGPL/LGPL
          fork most ASP.NET devs reached for before 2020. Unmaintained since 2020; several
